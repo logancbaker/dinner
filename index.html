@@ -104,6 +104,14 @@ h2 small { font-size: 15px; font-weight: 600; color: var(--soft); }
 .notes { margin-top: 24px; padding: 18px 22px; border-radius: 16px; background: var(--warn-bg); border-left: 6px solid var(--warn-line); font-size: 20px; }
 .notes b { display: block; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
 
+.pill.side { background: var(--warn-bg); }
+.sidesh { margin: 36px 0 14px; font-size: 30px; }
+.sidegrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.side h3 { margin: 0 0 10px; font-size: 24px; }
+.sing { margin: 0 0 12px; padding-left: 22px; font-size: 20px; line-height: 1.45; }
+.sstep { margin: 0; padding-left: 26px; font-size: 20px; line-height: 1.5; color: var(--ink); }
+.sstep li, .sing li { margin-bottom: 6px; }
+
 /* Non-recipe days */
 .empty { text-align: center; padding: 72px 20px 40px; }
 .empty .big { font-size: 88px; line-height: 1; }
@@ -218,7 +226,7 @@ h2 small { font-size: 15px; font-weight: 600; color: var(--soft); }
   function recipeView(d, key) {
     const ingOn = new Set(store("ing:" + key + ":" + d.name));
     const stepOn = new Set(store("step:" + key + ":" + d.name));
-    const types = (d.cookTypes || []).map(t => `<span class="pill">${esc(t)}</span>`).join("");
+    const types = (d.cookTypes || []).map(t => `<span class="pill">${esc(t)}</span>`).join("") + (d.sides || []).map(sd => `<span class="pill side">+ ${esc(sd.name)}</span>`).join("");
     const serves = d.serves ? `<span class="pill">Serves ${esc(d.serves)}</span>` : "";
     const ings = (d.ingredients || []).map((t, i) =>
       `<li><button class="ing${ingOn.has(i) ? " on" : ""}" data-kind="ing" data-i="${i}" aria-pressed="${ingOn.has(i)}"><span class="box">${CHECK}</span><span class="txt">${esc(t)}</span></button></li>`).join("");
@@ -231,7 +239,12 @@ h2 small { font-size: 15px; font-weight: 600; color: var(--soft); }
         <section class="card" aria-labelledby="h-steps"><h2 id="h-steps">Steps</h2><p class="hint">Tap a step when it's done.</p><ol class="steps">${steps}</ol>
           ${d.notes ? `<div class="notes"><b>Tip</b>${esc(d.notes)}</div>` : ""}
         </section>
-      </div>`;
+      </div>
+      ${(d.sides || []).length ? `<h2 class="sidesh">On the side</h2><div class="sidegrid">${d.sides.map(sd => `<section class="card side">
+        <h3>${esc(sd.name)}</h3>
+        ${(sd.ingredients || []).length ? `<ul class="sing">${sd.ingredients.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+        ${(sd.steps || []).length ? `<ol class="sstep">${sd.steps.map(t => `<li>${esc(t)}</li>`).join("")}</ol>` : ""}
+      </section>`).join("")}</div>` : ""}`;
   }
 
   function foot(wk) {
