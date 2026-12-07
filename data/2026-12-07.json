@@ -1,12 +1,6 @@
 {
- "weekStart": "2026-12-07",
- "familySize": 7,
  "days": {
   "d0": {
-   "kind": "recipe",
-   "recipeId": "easy-chicken-curry",
-   "name": "Easy Chicken Curry",
-   "serves": 7,
    "cookTypes": [
     "Stovetop"
    ],
@@ -26,20 +20,20 @@
     "2 limes",
     "3½ cups white rice"
    ],
+   "kind": "recipe",
+   "name": "Easy Chicken Curry",
+   "notes": "Chef tip: frying the curry powder in oil for a minute wakes up the spices, and lime at the end makes it taste bright.",
+   "recipeId": "easy-chicken-curry",
+   "serves": 7,
    "steps": [
     "Cook rice. Season chicken with ½ tsp salt.",
     "Cook onion in oil over medium heat until soft and golden, 6–7 minutes. Add garlic, ginger and curry powder; stir 1 minute until fragrant.",
     "Add chicken and stir to coat, 2 minutes. Pour in tomato sauce, coconut milk, broth, sugar and ½ tsp salt.",
     "Simmer uncovered, stirring now and then, 15–20 minutes, until the chicken is tender and the sauce is thick.",
     "Stir in spinach until wilted. Turn off the heat and add a squeeze of lime. Taste for salt."
-   ],
-   "notes": "Chef tip: frying the curry powder in oil for a minute wakes up the spices, and lime at the end makes it taste bright."
+   ]
   },
   "d1": {
-   "kind": "recipe",
-   "recipeId": "ham-and-cheese-quiche",
-   "name": "Ham and Cheese Quiche",
-   "serves": 7,
    "cookTypes": [
     "Breakfast for Dinner",
     "Oven Bake"
@@ -56,20 +50,20 @@
     "1 head romaine lettuce, for side salad",
     "¾ cup ranch dressing, for side salad"
    ],
+   "kind": "recipe",
+   "name": "Ham and Cheese Quiche",
+   "notes": "Chef tip: baking on a preheated sheet pan crisps the bottom crust. Pull it while the center still has a slight wobble; it sets as it rests.",
+   "recipeId": "ham-and-cheese-quiche",
+   "serves": 7,
    "steps": [
     "Heat oven to 375°F with a sheet pan on the lowest rack. Press one crust into a 9-inch pie dish and crimp the edge.",
     "Scatter ham, cheese and green onions in the crust.",
     "Whisk eggs, milk, salt and pepper until smooth; pour over the filling.",
     "Bake on the hot sheet pan 40–45 minutes, until the center barely jiggles. Rest 10 minutes before slicing.",
     "Serve with a romaine salad tossed with ranch."
-   ],
-   "notes": "Chef tip: baking on a preheated sheet pan crisps the bottom crust. Pull it while the center still has a slight wobble; it sets as it rests."
+   ]
   },
   "d2": {
-   "kind": "recipe",
-   "recipeId": "taco-pasta",
-   "name": "Taco Pasta",
-   "serves": 7,
    "cookTypes": [
     "Stovetop",
     "Quick (30 min)"
@@ -85,18 +79,18 @@
     "1¾ cups shredded cheddar cheese",
     "3 green onions, sliced"
    ],
+   "kind": "recipe",
+   "name": "Taco Pasta",
+   "notes": "Chef tip: stirring often keeps the pasta from sticking.",
+   "recipeId": "taco-pasta",
+   "serves": 7,
    "steps": [
     "Brown beef with onion in a large deep skillet; drain. Stir in taco seasoning.",
     "Add pasta, tomato sauce and broth. Bring to a boil, cover, and simmer on medium-low, stirring every few minutes, until the pasta is tender, 12–14 minutes. Add a splash of water if it gets dry.",
     "Stir in cream cheese and cheddar until creamy. Top with green onions."
-   ],
-   "notes": "Chef tip: stirring often keeps the pasta from sticking."
+   ]
   },
   "d3": {
-   "kind": "recipe",
-   "recipeId": "bbq-pulled-pork-sandwiches",
-   "name": "BBQ Pulled Pork Sandwiches",
-   "serves": 7,
    "cookTypes": [
     "Crock Pot",
     "Sandwiches & Wraps"
@@ -117,14 +111,18 @@
     "½ cup mayonnaise",
     "1 tsp sugar"
    ],
+   "kind": "recipe",
+   "name": "BBQ Pulled Pork Sandwiches",
+   "notes": "Chef tip: the splash of vinegar at the end cuts the richness and makes the sauce taste brighter. Leftovers freeze well.",
+   "recipeId": "bbq-pulled-pork-sandwiches",
+   "serves": 7,
    "steps": [
     "Mix brown sugar, smoked paprika, garlic powder, 1½ tsp salt and ½ tsp pepper. Rub all over the pork.",
     "Put onion in the slow cooker, pork on top, and pour broth around it. Cook on low 8–10 hours, until it shreds easily.",
     "Lift out the pork and shred it. Skim the fat off the juices, then stir ½ cup of the juices, the bbq sauce and 1 tbsp vinegar into the pork.",
     "For slaw: stir mayo, 1 tbsp vinegar, sugar, ½ tsp salt and ½ tsp pepper; toss with coleslaw mix.",
     "Toast the buns and pile on pork and slaw."
-   ],
-   "notes": "Chef tip: the splash of vinegar at the end cuts the richness and makes the sauce taste brighter. Leftovers freeze well."
+   ]
   },
   "d4": {
    "kind": "leftovers"
@@ -133,10 +131,6 @@
    "kind": "out"
   },
   "d6": {
-   "kind": "recipe",
-   "recipeId": "chicken-tortilla-soup",
-   "name": "Chicken Tortilla Soup",
-   "serves": 7,
    "cookTypes": [
     "Soup"
    ],
@@ -158,15 +152,21 @@
     "1 avocados",
     "1¼ cups shredded cheddar cheese"
    ],
+   "kind": "recipe",
+   "name": "Chicken Tortilla Soup",
+   "notes": "Chef tip: frying the spices in oil before adding liquid makes the soup much more flavorful.",
+   "recipeId": "chicken-tortilla-soup",
+   "serves": 7,
    "steps": [
     "Heat oven to 400°F. Toss tortilla strips with 1 tbsp oil and a pinch of salt; bake 8–10 minutes until crisp.",
     "Cook onion in 2 tbsp oil 5 minutes. Add garlic, chili powder, cumin and oregano and stir 1 minute.",
     "Add tomato sauce, broth and whole chicken breasts. Simmer gently 20 minutes.",
     "Shred the chicken and return it with beans and corn; heat through.",
     "Stir in the juice of 1 lime and half the cilantro, then taste for salt. Top bowls with avocado, cheese, tortilla strips, cilantro and lime wedges."
-   ],
-   "notes": "Chef tip: frying the spices in oil before adding liquid makes the soup much more flavorful."
+   ]
   }
  },
- "updatedAt": 1796648507918
+ "familySize": 7,
+ "updatedAt": 1796649268533,
+ "weekStart": "2026-12-07"
 }
