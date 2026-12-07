@@ -170,7 +170,7 @@ h2 small { font-size: 15px; font-weight: 600; color: var(--soft); }
     return fetch("data/" + key + ".json?t=" + Date.now(), { cache: "no-store" })
       .then(r => r.ok ? r.json() : null)
       .catch(() => (key in weeks ? weeks[key] : null))
-      .then(j => (weeks[key] = j));
+      .then(j => (weeks[key] = j && j.data && j.data.days ? j.data : j));
   }
 
   function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || "[]"); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return []; } }
