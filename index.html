@@ -105,6 +105,10 @@ h2 small { font-size: 15px; font-weight: 600; color: var(--soft); }
 .notes b { display: block; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
 
 .pill.side { background: var(--warn-bg); }
+.prep { margin: 0 0 24px; padding: 20px 24px; border-radius: 16px; background: var(--warn-bg); border-left: 6px solid var(--warn-line); }
+.prep h2 { margin: 0 0 6px; font-size: 26px; }
+.prep p { margin: 10px 0 0; font-size: 22px; line-height: 1.4; }
+.prep b { display: block; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; }
 .sidesh { margin: 36px 0 14px; font-size: 30px; }
 .sidegrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
 .side h3 { margin: 0 0 10px; font-size: 24px; }
@@ -234,6 +238,9 @@ h2 small { font-size: 15px; font-weight: 600; color: var(--soft); }
       `<li><button class="step${stepOn.has(i) ? " on" : ""}" data-kind="step" data-i="${i}" aria-pressed="${stepOn.has(i)}"><span class="num">${i + 1}</span><span class="txt">${esc(t)}</span></button></li>`).join("");
     return `<h1>${esc(d.name)}</h1>
       <div class="meta">${serves}${types}</div>
+      ${d.prepAhead && (d.prepAhead.am || d.prepAhead.pm) ? `<section class="prep" aria-label="Prep ahead"><h2>☀️ Prep-ahead day</h2>
+        ${d.prepAhead.am ? `<p><b>In the morning</b>${esc(d.prepAhead.am)}</p>` : ""}
+        ${d.prepAhead.pm ? `<p><b>At dinner</b>${esc(d.prepAhead.pm)}</p>` : ""}</section>` : ""}
       <div class="cols" data-key="${esc(key + ":" + d.name)}">
         <section class="card" aria-labelledby="h-ing"><h2 id="h-ing">Ingredients <small>${(d.ingredients || []).length} items</small></h2><p class="hint">Tap to check off.</p><ul class="ings">${ings}</ul></section>
         <section class="card" aria-labelledby="h-steps"><h2 id="h-steps">Steps</h2><p class="hint">Tap a step when it's done.</p><ol class="steps">${steps}</ol>
