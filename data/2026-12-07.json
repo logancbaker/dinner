@@ -1,0 +1,172 @@
+{
+ "weekStart": "2026-12-07",
+ "familySize": 7,
+ "days": {
+  "d0": {
+   "kind": "recipe",
+   "recipeId": "easy-chicken-curry",
+   "name": "Easy Chicken Curry",
+   "serves": 7,
+   "cookTypes": [
+    "Stovetop"
+   ],
+   "ingredients": [
+    "2¾ lb boneless chicken thighs, cut into bite-size pieces",
+    "2 tsp salt, divided",
+    "4 tbsp vegetable oil",
+    "2 yellow onion, diced",
+    "5 cloves garlic, minced",
+    "2 tbsp fresh ginger, grated",
+    "4 tbsp curry powder",
+    "2 cans tomato sauce",
+    "2 cans coconut milk",
+    "1 cup chicken broth",
+    "2 tsp sugar",
+    "3½ cups spinach",
+    "2 limes",
+    "3½ cups white rice"
+   ],
+   "steps": [
+    "Cook rice. Season chicken with ½ tsp salt.",
+    "Cook onion in oil over medium heat until soft and golden, 6–7 minutes. Add garlic, ginger and curry powder; stir 1 minute until fragrant.",
+    "Add chicken and stir to coat, 2 minutes. Pour in tomato sauce, coconut milk, broth, sugar and ½ tsp salt.",
+    "Simmer uncovered, stirring now and then, 15–20 minutes, until the chicken is tender and the sauce is thick.",
+    "Stir in spinach until wilted. Turn off the heat and add a squeeze of lime. Taste for salt."
+   ],
+   "notes": "Chef tip: frying the curry powder in oil for a minute wakes up the spices, and lime at the end makes it taste bright."
+  },
+  "d1": {
+   "kind": "recipe",
+   "recipeId": "ham-and-cheese-quiche",
+   "name": "Ham and Cheese Quiche",
+   "serves": 7,
+   "cookTypes": [
+    "Breakfast for Dinner",
+    "Oven Bake"
+   ],
+   "ingredients": [
+    "1 package refrigerated pie crusts, use 1 crust",
+    "1¾ cups diced ham",
+    "1¾ cups shredded cheddar cheese",
+    "3 green onions, sliced",
+    "7 eggs",
+    "1¾ cups milk",
+    "¾ tsp salt",
+    "½ tsp black pepper",
+    "1 head romaine lettuce, for side salad",
+    "¾ cup ranch dressing, for side salad"
+   ],
+   "steps": [
+    "Heat oven to 375°F with a sheet pan on the lowest rack. Press one crust into a 9-inch pie dish and crimp the edge.",
+    "Scatter ham, cheese and green onions in the crust.",
+    "Whisk eggs, milk, salt and pepper until smooth; pour over the filling.",
+    "Bake on the hot sheet pan 40–45 minutes, until the center barely jiggles. Rest 10 minutes before slicing.",
+    "Serve with a romaine salad tossed with ranch."
+   ],
+   "notes": "Chef tip: baking on a preheated sheet pan crisps the bottom crust. Pull it while the center still has a slight wobble; it sets as it rests."
+  },
+  "d2": {
+   "kind": "recipe",
+   "recipeId": "taco-pasta",
+   "name": "Taco Pasta",
+   "serves": 7,
+   "cookTypes": [
+    "Stovetop",
+    "Quick (30 min)"
+   ],
+   "ingredients": [
+    "1¼ lb ground beef",
+    "1 yellow onion, finely diced",
+    "1 package taco seasoning",
+    "1¼ lb small pasta shells",
+    "1 can tomato sauce",
+    "3 cups beef broth",
+    "5 oz cream cheese, cubed",
+    "1¾ cups shredded cheddar cheese",
+    "3 green onions, sliced"
+   ],
+   "steps": [
+    "Brown beef with onion in a large deep skillet; drain. Stir in taco seasoning.",
+    "Add pasta, tomato sauce and broth. Bring to a boil, cover, and simmer on medium-low, stirring every few minutes, until the pasta is tender, 12–14 minutes. Add a splash of water if it gets dry.",
+    "Stir in cream cheese and cheddar until creamy. Top with green onions."
+   ],
+   "notes": "Chef tip: stirring often keeps the pasta from sticking."
+  },
+  "d3": {
+   "kind": "recipe",
+   "recipeId": "bbq-pulled-pork-sandwiches",
+   "name": "BBQ Pulled Pork Sandwiches",
+   "serves": 7,
+   "cookTypes": [
+    "Crock Pot",
+    "Sandwiches & Wraps"
+   ],
+   "ingredients": [
+    "3½ lb pork shoulder, boneless",
+    "1 tbsp brown sugar",
+    "1 tbsp smoked paprika",
+    "1 tsp garlic powder",
+    "2 tsp salt, divided",
+    "1 tsp black pepper, divided",
+    "1 yellow onion, sliced",
+    "½ cup chicken broth",
+    "1½ cups bbq sauce",
+    "2 tbsp apple cider vinegar, divided",
+    "7 hamburger buns",
+    "1 bag coleslaw mix",
+    "½ cup mayonnaise",
+    "1 tsp sugar"
+   ],
+   "steps": [
+    "Mix brown sugar, smoked paprika, garlic powder, 1½ tsp salt and ½ tsp pepper. Rub all over the pork.",
+    "Put onion in the slow cooker, pork on top, and pour broth around it. Cook on low 8–10 hours, until it shreds easily.",
+    "Lift out the pork and shred it. Skim the fat off the juices, then stir ½ cup of the juices, the bbq sauce and 1 tbsp vinegar into the pork.",
+    "For slaw: stir mayo, 1 tbsp vinegar, sugar, ½ tsp salt and ½ tsp pepper; toss with coleslaw mix.",
+    "Toast the buns and pile on pork and slaw."
+   ],
+   "notes": "Chef tip: the splash of vinegar at the end cuts the richness and makes the sauce taste brighter. Leftovers freeze well."
+  },
+  "d4": {
+   "kind": "leftovers"
+  },
+  "d5": {
+   "kind": "out"
+  },
+  "d6": {
+   "kind": "recipe",
+   "recipeId": "chicken-tortilla-soup",
+   "name": "Chicken Tortilla Soup",
+   "serves": 7,
+   "cookTypes": [
+    "Soup"
+   ],
+   "ingredients": [
+    "7 corn tortillas, cut into strips",
+    "4 tbsp vegetable oil, divided",
+    "1 yellow onion, diced",
+    "4 cloves garlic, minced",
+    "2½ tsp chili powder",
+    "1½ tsp cumin",
+    "1½ tsp dried oregano",
+    "1 can tomato sauce",
+    "8¼ cups chicken broth",
+    "1¾ lb boneless chicken breast",
+    "1 can black beans, drained",
+    "1¼ cups frozen corn",
+    "3 limes",
+    "1 bunch cilantro, chopped",
+    "1 avocados",
+    "1¼ cups shredded cheddar cheese"
+   ],
+   "steps": [
+    "Heat oven to 400°F. Toss tortilla strips with 1 tbsp oil and a pinch of salt; bake 8–10 minutes until crisp.",
+    "Cook onion in 2 tbsp oil 5 minutes. Add garlic, chili powder, cumin and oregano and stir 1 minute.",
+    "Add tomato sauce, broth and whole chicken breasts. Simmer gently 20 minutes.",
+    "Shred the chicken and return it with beans and corn; heat through.",
+    "Stir in the juice of 1 lime and half the cilantro, then taste for salt. Top bowls with avocado, cheese, tortilla strips, cilantro and lime wedges."
+   ],
+   "notes": "Chef tip: frying the spices in oil before adding liquid makes the soup much more flavorful."
+  }
+ },
+ "updatedAt": 1796648507918
+}
