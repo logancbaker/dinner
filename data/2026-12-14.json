@@ -1,28 +1,216 @@
 {
  "days": {
   "d0": {
-   "kind": "none"
+   "cookTypes": [
+    "Oven Bake",
+    "Quick (30 min)"
+   ],
+   "ingredients": [
+    "3 lb cod fish fillets, cod, about 1 inch thick",
+    "1½ tsp salt",
+    "¾ tsp black pepper",
+    "1 cup mayonnaise, divided",
+    "2½ tsp dijon mustard",
+    "3 lemons",
+    "1¼ cups panko breadcrumbs",
+    "1 cup grated parmesan cheese",
+    "4 tbsp butter, melted",
+    "¾ tsp garlic powder",
+    "1 bunch fresh parsley, chopped, divided",
+    "4 tbsp dill pickles, finely chopped"
+   ],
+   "kind": "recipe",
+   "name": "Parmesan-Crusted Cod with Lemony Tartar Sauce",
+   "notes": "Frozen cod works well; thaw it overnight in the fridge and pat it very dry.",
+   "recipeId": "parmesan-crusted-cod",
+   "serves": 7,
+   "sides": [
+    {
+     "ingredients": [],
+     "name": "Romain lettuce",
+     "steps": []
+    }
+   ],
+   "steps": [
+    "Heat oven to 425°F and line a sheet pan with parchment. Pat the fish very dry, tuck any thin tail ends under so it cooks evenly, set it on the pan and season with the salt and pepper.",
+    "Stir ¼ cup mayonnaise with the dijon and the zest of 1 lemon, and spread it thinly over the tops of the fish.",
+    "Mix the panko, parmesan, melted butter, garlic powder and half the parsley, and press it firmly onto the fish.",
+    "Bake 10–15 minutes, depending on thickness, until the crumbs are golden and the fish flakes easily and reaches 145°F. If the top needs more color, broil 1 minute, watching closely.",
+    "Meanwhile, for the tartar sauce, stir the rest of the mayonnaise with the pickles, 1 tbsp pickle juice and a good squeeze of the zested lemon.",
+    "Scatter the rest of the parsley over the fish and serve with the tartar sauce and the second lemon in wedges."
+   ]
   },
   "d1": {
-   "kind": "none"
+   "cookTypes": [
+    "Breakfast for Dinner",
+    "Casserole"
+   ],
+   "ingredients": [
+    "1 lb breakfast sausage",
+    "1 bag frozen hash browns, shredded, 30 oz, thawed",
+    "1¾ cups shredded cheddar cheese, divided",
+    "4 green onions, sliced, divided",
+    "11 eggs",
+    "1½ cups milk",
+    "1 tsp dijon mustard",
+    "½ tsp hot sauce",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp garlic powder",
+    "½ tsp smoked paprika"
+   ],
+   "kind": "recipe",
+   "name": "Sausage Hash Brown Breakfast Casserole",
+   "notes": "Assemble it the night before and bake straight from the fridge, adding about 10 minutes.",
+   "recipeId": "sausage-hash-brown-breakfast-casserole",
+   "serves": 7,
+   "steps": [
+    "Heat oven to 375°F and grease a 9x13.",
+    "Brown the sausage, breaking it up, until no pink remains; drain.",
+    "Spread the hash browns in the dish, then add the sausage, 1½ cups cheese and half the green onions.",
+    "Whisk the eggs, milk, dijon, hot sauce, salt, pepper and garlic powder; pour over evenly. Top with the rest of the cheese and a dusting of smoked paprika.",
+    "Bake 45–55 minutes, until puffed, golden and set in the center (160°F). Rest 10 minutes, then scatter the rest of the green onions on top."
+   ]
   },
   "d2": {
-   "kind": "none"
+   "cookTypes": [
+    "Crock Pot",
+    "Soup"
+   ],
+   "ingredients": [
+    "2¼ lb boneless chicken breast",
+    "1 yellow onion, diced",
+    "4 cloves garlic, minced",
+    "2 cans diced green chiles, 4 oz cans",
+    "3 cans great northern beans, drained and rinsed",
+    "3½ cups chicken broth",
+    "2 tsp cumin",
+    "1 tsp dried oregano",
+    "1 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "7 oz cream cheese, cubed",
+    "1 cup frozen corn",
+    "2 limes",
+    "1 bunch cilantro, chopped, divided",
+    "1½ cups shredded mexican cheese blend",
+    "1 cup sour cream",
+    "1¾ cups tortilla chips, lightly crushed",
+    "pickled jalapeños, optional"
+   ],
+   "kind": "recipe",
+   "name": "White Chicken Chili",
+   "notes": "Creamy, mild and kid-friendly, and it freezes well.",
+   "prepAhead": {
+    "am": "Put everything from step 1 in the crock pot on LOW (6–7 hours).",
+    "pm": "Shred the chicken, stir in the cream cheese and corn, and finish with lime and cilantro (about 20 minutes)."
+   },
+   "recipeId": "white-chicken-chili",
+   "serves": 7,
+   "steps": [
+    "Put the chicken, onion, garlic, green chiles, beans, broth, cumin, oregano, chili powder, salt and pepper in the slow cooker.",
+    "Cook on LOW 6–7 hours (or HIGH 3–4), until the chicken shreds easily.",
+    "Shred the chicken right in the pot. Stir in the cream cheese and corn; cover 15 minutes, then stir until creamy.",
+    "Mash some of the beans against the side of the pot to thicken it. Stir in the juice of 1 lime and half the cilantro.",
+    "Top with the cheese, sour cream, the rest of the cilantro, crushed tortilla chips and the second lime in wedges, with pickled jalapeños at the table for anyone who wants heat."
+   ]
   },
   "d3": {
-   "kind": "none"
+   "kind": "leftovers"
   },
   "d4": {
-   "kind": "none"
+   "cookTypes": [
+    "Crock Pot"
+   ],
+   "ingredients": [
+    "3½ lb chuck roast",
+    "1 tsp black pepper",
+    "1 tbsp vegetable oil",
+    "1 yellow onion, thickly sliced",
+    "1 jar pepperoncini peppers, 16 oz, with juice, divided",
+    "1 package ranch seasoning",
+    "1 package au jus gravy mix",
+    "4 tbsp butter, cut into pieces",
+    "1 bunch fresh parsley, chopped"
+   ],
+   "kind": "recipe",
+   "name": "Mississippi Pot Roast",
+   "notes": "Spoon it and plenty of the juices over mashed potatoes or buttered egg noodles.",
+   "prepAhead": {
+    "am": "Sear the roast and deglaze the skillet, then load the onion, roast, skillet juices, packets, butter and pepperoncini into the crock pot on LOW (8–9 hours).",
+    "pm": "Skim the fat, shred the beef in the juices and finish with a splash of pepperoncini juice, sliced pepperoncini and the parsley."
+   },
+   "recipeId": "mississippi-pot-roast",
+   "serves": 7,
+   "sides": [
+    {
+     "ingredients": [
+      "1 bag baby carrots",
+      "1 cup ranch dressing"
+     ],
+     "name": "Baby carrots & ranch",
+     "steps": [
+      "Serve carrots with ranch for dipping."
+     ]
+    },
+    {
+     "ingredients": [
+      "3 bags fresh Broccoli Florrets",
+      "3 tbsp butter",
+      "¾ tsp salt"
+     ],
+     "name": "Steamed broccoli with butter",
+     "steps": [
+      "Steam or microwave the broccoli as the bag says.",
+      "Toss with butter and salt."
+     ]
+    }
+   ],
+   "steps": [
+    "Pat the roast dry and season it all over with the pepper. Sear it in the oil in a large skillet over medium-high heat until deep brown, 4–5 minutes per side.",
+    "Scatter the onion in the slow cooker and set the roast on top. Pour ¼ cup pepperoncini juice and ¼ cup water into the hot skillet, scrape up the browned bits and pour it around the roast.",
+    "Sprinkle the ranch seasoning and au jus mix over the roast, top with the butter and tuck about 8 pepperoncini around it.",
+    "Cover and cook on LOW 8–9 hours (or HIGH 5–6), until the beef falls apart.",
+    "Skim off most of the fat, then shred the beef right in the juices with two forks, discarding any big pieces of fat. Taste and add a splash more pepperoncini juice if it needs brightness.",
+    "Serve in shallow bowls with plenty of the juices, topped with a few sliced pepperoncini and the parsley."
+   ]
   },
   "d5": {
-   "kind": "none"
+   "kind": "out"
   },
   "d6": {
-   "kind": "none"
+   "cookTypes": [
+    "Stovetop",
+    "Quick (30 min)"
+   ],
+   "ingredients": [
+    "1¾ lb penne pasta",
+    "1¾ lb boneless chicken breast",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tsp garlic powder",
+    "2 tbsp olive oil",
+    "3½ cups spinach",
+    "2 jars pesto",
+    "2 lemons",
+    "1 cup grated parmesan cheese",
+    "½ tsp red pepper flakes, optional, for serving"
+   ],
+   "kind": "recipe",
+   "name": "Pesto Chicken Pasta",
+   "notes": "A splash of the starchy pasta water is what makes jarred pesto creamy.",
+   "recipeId": "pesto-chicken-pasta",
+   "serves": 7,
+   "steps": [
+    "Cook the penne in well-salted water; save 1 cup pasta water before draining.",
+    "Slice the chicken into thin cutlets and season with the salt, pepper and garlic powder. Cook in the oil over medium-high heat 3–4 minutes per side, until golden and 165°F. Rest, then slice.",
+    "Return the hot pasta to the pot, add the spinach and stir until it wilts.",
+    "Stir in the pesto, the zest of the lemon, the juice of half, and enough pasta water to make it glossy and creamy. Toss with the chicken and top with the parmesan.",
+    "Serve with the rest of the lemon in wedges and pepper flakes at the table."
+   ]
   }
  },
  "familySize": 7,
- "updatedAt": 1797199714785,
+ "updatedAt": 1797211645860,
  "weekStart": "2026-12-14"
 }
