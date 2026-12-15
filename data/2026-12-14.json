@@ -155,14 +155,15 @@
     },
     {
      "ingredients": [
-      "3 bags fresh Broccoli Florrets",
-      "3 tbsp butter",
-      "¾ tsp salt"
+      "2½ lb broccoli florets",
+      "4 tbsp butter",
+      "¾ tsp salt",
+      "1 lemons"
      ],
      "name": "Steamed broccoli with butter",
      "steps": [
-      "Steam or microwave the broccoli as the bag says.",
-      "Toss with butter and salt."
+      "Bring 1 inch of water to a boil in a large pot. Add the broccoli, cover and steam 4–5 minutes, until bright green and just tender.",
+      "Drain and toss with butter, salt and a squeeze of lemon."
      ]
     }
    ],
@@ -211,6 +212,6 @@
   }
  },
  "familySize": 7,
- "updatedAt": 1797211645860,
+ "updatedAt": 1797337001459,
  "weekStart": "2026-12-14"
 }
