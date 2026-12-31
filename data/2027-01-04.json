@@ -1,0 +1,188 @@
+{
+ "days": {
+  "d0": {
+   "cookTypes": [
+    "Oven Bake"
+   ],
+   "ingredients": [
+    "2¾ lb boneless chicken breast",
+    "1 cup all-purpose flour",
+    "2 tsp salt",
+    "1 tsp black pepper",
+    "2 tsp garlic powder",
+    "4 eggs",
+    "1¾ cups panko breadcrumbs",
+    "1½ cups grated parmesan cheese, divided",
+    "¾ cup olive oil",
+    "4 tbsp butter",
+    "5 cloves garlic, minced",
+    "4 jars marinara sauce",
+    "2¾ cups shredded mozzarella cheese",
+    "1¾ lb spaghetti",
+    "7 tbsp fresh basil, torn"
+   ],
+   "kind": "recipe",
+   "name": "Chicken Parmesan",
+   "notes": "Serve the extra warm sauce at the table for dipping.",
+   "recipeId": "chicken-parmesan",
+   "serves": 7,
+   "steps": [
+    "Heat oven to 425°F. Slice the chicken breasts in half horizontally into thin cutlets.",
+    "Season the flour with the salt, pepper and garlic powder. Beat the eggs in a second dish. Mix the panko and ½ cup parmesan in a third.",
+    "Dredge the cutlets in flour, then egg, then panko, pressing to coat. Fry in the hot oil over medium-high heat 3 minutes per side, until golden, and move to a sheet pan.",
+    "Meanwhile, melt the butter in a saucepan, cook the garlic 1 minute, then add the marinara and simmer 5 minutes.",
+    "Spoon a little sauce on the center of each cutlet (leave the edges crispy), top with the mozzarella and the rest of the parmesan, and bake 8–10 minutes, until melted and the chicken reaches 165°F.",
+    "Cook the spaghetti in salted water and toss with most of the remaining sauce. Top everything with the basil."
+   ]
+  },
+  "d1": {
+   "cookTypes": [
+    "Stovetop"
+   ],
+   "ingredients": [
+    "¾ cup breadcrumbs",
+    "½ cup milk",
+    "1¾ lb ground beef",
+    "1 eggs",
+    "1 yellow onion, grated",
+    "1½ tsp salt",
+    "¾ tsp black pepper",
+    "½ tsp ground allspice",
+    "4 tbsp butter",
+    "4 tbsp all-purpose flour",
+    "2½ cups beef broth",
+    "¾ cup heavy cream",
+    "2 tbsp worcestershire sauce",
+    "1½ tsp dijon mustard",
+    "14 oz egg noodles",
+    "1 can cranberry sauce, jellied"
+   ],
+   "kind": "recipe",
+   "name": "Swedish Meatballs",
+   "notes": "The sweet-tart cranberry sauce on the side is the classic Swedish touch, and kids love it.",
+   "recipeId": "swedish-meatballs",
+   "serves": 7,
+   "steps": [
+    "Heat oven to 400°F. Soak the breadcrumbs in the milk 5 minutes.",
+    "Add the beef, egg, onion, salt, pepper and allspice; mix gently. Roll into 1½-inch balls and bake on a lined sheet pan 15 minutes, until browned and 160°F inside.",
+    "Meanwhile, cook the noodles in salted water.",
+    "Melt the butter in a large skillet, whisk in the flour and cook 1–2 minutes, until golden. Whisk in the broth, cream, worcestershire and dijon and simmer until thick, 3–4 minutes.",
+    "Add the meatballs and simmer 5 minutes. Serve over the noodles with a spoonful of cranberry sauce on the side."
+   ]
+  },
+  "d2": {
+   "cookTypes": [
+    "Casserole"
+   ],
+   "ingredients": [
+    "1 lb penne pasta",
+    "1 lb italian sausage, casings removed",
+    "3 cloves garlic, minced",
+    "2 tbsp tomato paste",
+    "¼ tsp red pepper flakes, optional",
+    "1 jar marinara sauce",
+    "1 can tomato sauce",
+    "14 oz ricotta cheese",
+    "1 eggs",
+    "2¾ cups shredded mozzarella cheese, divided",
+    "¾ cup grated parmesan cheese, divided",
+    "4 tbsp fresh basil, chopped, divided",
+    "½ tsp salt",
+    "½ tsp black pepper"
+   ],
+   "kind": "recipe",
+   "name": "Sausage Baked Ziti",
+   "notes": "The sauce looks loose going in; the pasta drinks it up as it bakes.",
+   "prepAhead": {
+    "am": "Assemble the whole dish through step 5, top with the cheese, cover with foil and refrigerate.",
+    "pm": "Bake covered 30 minutes (it goes in cold), then uncover for 15–20 more until golden. Finish with the rest of the basil."
+   },
+   "recipeId": "baked-ziti",
+   "serves": 7,
+   "steps": [
+    "Heat oven to 375°F. Boil the penne in well-salted water 2 minutes less than the package says; drain.",
+    "Meanwhile, brown the sausage in a large skillet over medium-high heat, breaking it up, until well browned and no pink remains, 6–8 minutes.",
+    "Add the garlic, tomato paste and red pepper flakes and stir 1 minute, until the paste turns brick red. Add the marinara and tomato sauce and simmer 5 minutes.",
+    "Mix the ricotta, egg, ¼ cup parmesan, half the basil, the salt and pepper.",
+    "Stir the pasta into the sauce with 1 cup mozzarella. Spread half in a 9x13, dollop the ricotta mix over it, then add the rest of the pasta.",
+    "Top with the rest of the mozzarella and parmesan. Cover with foil and bake 20 minutes; uncover and bake 15 more, until golden at the edges.",
+    "Rest 10 minutes, then scatter the rest of the basil on top."
+   ]
+  },
+  "d3": {
+   "kind": "leftovers"
+  },
+  "d4": {
+   "cookTypes": [
+    "Oven Bake"
+   ],
+   "ingredients": [
+    "2½ cups panko breadcrumbs",
+    "4 tbsp olive oil",
+    "¾ cup grated parmesan cheese",
+    "1½ tsp smoked paprika",
+    "1½ tsp garlic powder",
+    "2 tsp salt",
+    "¾ tsp black pepper",
+    "¾ cup all-purpose flour",
+    "3 eggs",
+    "4 tbsp dijon mustard, divided",
+    "3 lb chicken tenders",
+    "½ cup mayonnaise, for honey mustard",
+    "4 tbsp honey, for honey mustard",
+    "1 bag frozen french fries"
+   ],
+   "kind": "recipe",
+   "name": "Crispy Baked Chicken Tenders",
+   "notes": "For the grown-ups, drizzle on honey mixed with a pinch of red pepper flakes.",
+   "recipeId": "crispy-baked-chicken-tenders",
+   "serves": 7,
+   "steps": [
+    "Heat oven to 425°F. Put the fries in to bake according to the bag.",
+    "Toast the panko in the oil in a skillet over medium heat, stirring, 3–4 minutes, until golden. Let it cool, then mix in the parmesan, smoked paprika and garlic powder.",
+    "Season the flour with the salt and pepper. Beat the eggs with 1 tbsp dijon in another dish. Pat the tenders dry.",
+    "Dredge the tenders in flour, then egg, then press into the panko. Set on a wire rack over a sheet pan (or on parchment).",
+    "Bake 15–18 minutes, until 165°F. Stir the mayonnaise, honey and the rest of the dijon for dipping."
+   ]
+  },
+  "d5": {
+   "kind": "out"
+  },
+  "d6": {
+   "cookTypes": [
+    "Sheet Pan",
+    "Quick (30 min)"
+   ],
+   "ingredients": [
+    "2¾ lb salmon fillets",
+    "2 bunches asparagus, woody ends snapped off",
+    "2 tbsp olive oil",
+    "½ cup grated parmesan cheese",
+    "6 tbsp butter, melted",
+    "5 cloves garlic, minced",
+    "2 tsp dijon mustard",
+    "2 lemons",
+    "2 bunches fresh parsley, chopped",
+    "3 tsp salt, divided",
+    "1 tsp black pepper",
+    "3½ cups white rice"
+   ],
+   "kind": "recipe",
+   "name": "Lemon Garlic Butter Salmon with Asparagus",
+   "notes": "Spoon the lemon-garlic pan juices over the rice; it's the best part.",
+   "recipeId": "baked-salmon-with-asparagus",
+   "serves": 7,
+   "steps": [
+    "Heat oven to 425°F and start the rice.",
+    "Toss the asparagus with the oil and ½ tsp salt on a sheet pan, push it to one side and sprinkle with the parmesan.",
+    "Pat the salmon dry, season with 1 tsp salt and the pepper, and set it on the other side of the pan.",
+    "Stir the melted butter, garlic, dijon and the zest of the lemon; spoon it over the salmon.",
+    "Bake 10–12 minutes, until the salmon flakes easily and reaches 145°F in the thickest part.",
+    "Squeeze the lemon over everything, scatter the parsley on top, and spoon the buttery pan juices over the salmon and rice."
+   ]
+  }
+ },
+ "familySize": 7,
+ "updatedAt": 1798743156228,
+ "weekStart": "2027-01-04"
+}
